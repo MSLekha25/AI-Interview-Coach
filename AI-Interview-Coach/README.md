@@ -68,7 +68,8 @@ VITE_API_URL=http://localhost:5000/api
 - `GET /api/analytics/` - Retrieve dashboard statistics
 
 ## Screenshots
-*(Add screenshots of the Dashboard, Mock Interview session, and Charts here)*
+<img width="1920" height="1080" alt="Screenshot 2026-06-07 132455" src="https://github.com/user-attachments/assets/f0f3ac6d-9520-4824-9a62-1cb84ebb9fe3" />
+
 
 ## Future Enhancements
 - Integration with real LLM APIs (OpenAI/Anthropic) instead of simulated AI logic.
